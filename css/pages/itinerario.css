@@ -1,0 +1,17 @@
+/* formularios y plan de viaje */
+.itinerary{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}
+.itinerary>*{min-width:0}
+.itinerary h2{font-size:1.5rem}
+.itinerary .form-panel+.form-panel{margin-top:22px}
+.itinerary .form-panel .btn{width:100%}
+
+/* Días y actividades */
+.day{margin-bottom:22px;padding:22px;border:1px solid var(--border);border-radius:var(--radius)}
+.day__title{color:var(--brown)}
+.activity{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--border)}
+.activity__time{font-family:var(--heading);font-weight:800;color:#8a6507}
+.activity__name{flex:1;min-width:0;overflow-wrap:anywhere}
+
+@media(max-width:900px){
+  .itinerary{grid-template-columns:1fr}
+}
