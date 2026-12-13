@@ -1,0 +1,11 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Temporales y comprimidos
+*.log
+*.tmp
+*.zip
