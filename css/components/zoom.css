@@ -1,0 +1,7 @@
+/* Zoom: el marco queda fijo y la imagen se acerca */
+.zoom{display:block;overflow:hidden}
+.zoom--detail{border-radius:13px}
+.zoom img,.hero-image{transition:transform .5s ease}
+.destination-card:hover .zoom img,.offer-card:hover .zoom img,.zoom--detail:hover img{transform:scale(1.045)}
+.home-hero:hover .hero-image{transform:scale(1.055)}
+@media(prefers-reduced-motion:reduce){.zoom img,.home-hero .hero-image,.destination-visual img,.offer-feature img{transform:none!important}}

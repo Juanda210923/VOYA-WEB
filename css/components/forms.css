@@ -15,7 +15,7 @@ textarea.form-control{min-height:140px;resize:vertical}
 }
 
 /* Validación */
-.form-control.invalid{border-color:var(--red);background:#fff5f4}
+.form-control.invalid{border-color:var(--ink);background:#fff5f4}
 .form-control.invalid:focus{outline-color:rgba(255,59,48,.35)}
 .form-error{color:#c62d24;font-size:.78rem;font-weight:700;min-height:0}
 .form-error:empty{display:none}

@@ -2,7 +2,7 @@
 .destination-card,.offer-card,.review-card,.category-card,.info-card{background:#fff;border:1px solid rgba(0,0,0,.05);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(35,29,20,.045);transition:transform .2s,box-shadow .2s}
 .destination-card:hover,.offer-card:hover,.category-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
 .card-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.heart{color:var(--red);font-size:1.25rem}
+.heart{color:var(--ink);font-size:1.25rem}
 
 /* Tarjeta de destino */
 .destination-card__image{height:220px;width:100%}
@@ -24,6 +24,7 @@
 .stars{color:var(--gold);letter-spacing:2px;margin:10px 0}
 .review-person{display:flex;align-items:center;gap:12px;margin-top:18px}
 .avatar{width:42px;height:42px;border-radius:50%;background:#e5d7b4;display:grid;place-items:center;font-weight:800;color:var(--brown)}
+.
 
 /* Tarjeta de información */
 .info-card{padding:22px;margin-bottom:18px}
