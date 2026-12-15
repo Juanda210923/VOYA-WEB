@@ -3,7 +3,7 @@
 .login-card .header__brand{margin-bottom:25px}
 .login-card h1{font-size:2rem;margin-bottom:10px}
 .login-card>p{margin-bottom:25px}
-.login-links{display:flex;justify-content:space-between;gap:10px;font-size:.83rem;color:#8a6507;font-weight:700;margin-top:15px}
+.login-links{display:flex;justify-content:space-between;gap:10px;font-size:.83rem;color:var(--ink);font-weight:700;margin-top:15px}
 
 @media(max-width:600px){
   .login-card{padding:24px}
