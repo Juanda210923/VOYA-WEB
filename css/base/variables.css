@@ -1,19 +1,18 @@
 :root{
-  --gold:#E5A913;
-  --gold-hover:#cf950c;
-  --gold-light:#fef8eb;
-  --brown:#3B3224;
-  --brown-dark:#2B2317;
-  --cream:#F7F5EE;
-  --white:#fff;
-  --ink:#222;
-  --muted:#666;
-  --gray:#EFEFEF;
-  --border:#e5e1d8;
-  --red:#FF3B30;
-  --radius:14px;
+  --gold:#f07862;
+  --gold-hover:#e76550;
+  --gold-light:#352923;
+  --brown:#e9e2d7;
+  --brown-dark:#f4eee5;
+  --cream:#111c22;
+  --white:#19272e;
+  --ink:#f2eee8;
+  --muted:#b5c0c1;
+  --gray:#223139;
+  --border:rgba(220,231,226,.13);
+  --radius:18px;
   --pill:999px;
-  --shadow:0 8px 26px rgba(34,28,18,.09);
+  --shadow:0 18px 48px rgba(0,0,0,.22);
   --heading:'Montserrat',sans-serif;
   --body:'Open Sans',sans-serif;
 }

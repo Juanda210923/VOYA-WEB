@@ -7,7 +7,7 @@ button,input,textarea,select{font:inherit}
 button,.btn{cursor:pointer}
 
 /* Accesibilidad */
-:focus-visible{outline:3px solid #7b5b09;outline-offset:3px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
