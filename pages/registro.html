@@ -1,0 +1,104 @@
+<!-- inicio de página -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="VOYA: descubre destinos y planifica tu próximo viaje.">
+    <title>VOYA — Crear cuenta</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<!-- cuerpo/menu -->
+<body class="home-page">
+<div class="home-shell">
+    <aside class="home-sidebar" aria-label="Navegación principal">
+        <a class="home-brand" href="../index.html" aria-label="VOYA, inicio">
+            <span class="home-brand__symbol" aria-hidden="true">V</span><span>VOYA</span>
+        </a>
+        <nav class="home-nav">
+            <a class="home-nav__link" href="../index.html"><span aria-hidden="true">⌂</span>Inicio</a>
+            <a class="home-nav__link" href="explorar.html"><span aria-hidden="true">⌕</span>Explorar</a>
+            <a class="home-nav__link" href="ofertas.html"><span aria-hidden="true">◇</span>Ofertas</a>
+            <a class="home-nav__link" href="itinerario.html"><span aria-hidden="true">▤</span>Itinerario</a>
+            <a class="home-nav__link" href="favoritos.html"><span aria-hidden="true">♡</span>Favoritos</a>
+            <a class="home-nav__link" href="soporte.html"><span aria-hidden="true">?</span>Soporte</a>
+        </nav>
+        <div class="sidebar-note">
+            <span class="sidebar-note__route" aria-hidden="true">✳</span>
+            <p>Hay lugares que cambian tu manera de ver el mundo.</p>
+            <a href="explorar.html">Encuentra el tuyo <span aria-hidden="true">↗</span></a>
+        </div>
+    </aside>
+
+    <main class="home-main">
+        <header class="home-topbar">
+                <a class="home-topbar__mobile-brand" href="../index.html"><span class="home-brand__symbol">V</span> VOYA</a>
+                <div class="topbar-context"><span class="context-dot"></span> CREACION DE CUENTA </div>
+                <a class="topbar-account topbar-login-cta" href="../index.html"><span class="topbar-avatar">⌂</span><span>Inicio</span><span aria-hidden="true">↗</span></a>
+            </header>
+
+<section class="login-card">
+            
+            <!-- sección 1-->
+   <span class="eyebrow">Registrar cuenta</span>
+        <p>Querido usuario para realizar la creación de su cuenta, 
+        llene los campos del siguiente formulario siguiendo las instrucciones dadas:</p>
+        
+        <br>
+        
+        <form action="#" method="get" novalidate data-validar>
+            <div class="form-group"><label for="nombre">Nombre</label><input class="form-control" id="nombre"
+                    name="nombre" placeholder="Nombre completo" minlength="3" pattern="[\p{L} \-]{3,40}"
+                    data-mensaje="Usa solo letras y espacios (3 a 40 caracteres)." required></div>
+
+            <div class="form-group"><label for="fecha">Fecha de nacimiento</label><input class="form-control"
+                    id="fecha" name="fecha" type="date" min="1900-01-01" data-sin-futuro required></div>
+
+            <div class="form-group"><label for="cedula">Número de cédula</label><input class="form-control"
+                    id="cedula" name="cedula" type="tel" inputmode="numeric" placeholder="Ej: 1049802673"
+                    pattern="[0-9]{10}" data-mensaje="La cédula debe tener 10 dígitos, solo números." required></div>
+
+            <div class="form-group"><label for="celular">Número de celular</label><input class="form-control"
+                    id="celular" name="celular" type="tel" inputmode="numeric" placeholder="3181234567"
+                    pattern="3[0-9]{9}" data-mensaje="El celular debe tener 10 dígitos, acordé al país de residencia" required></div>
+
+            <div class="form-group"><label for="email">Correo electrónico</label><input class="form-control"
+                    id="email" name="correo" type="email" placeholder="tu@correo.com" required></div>
+
+            <div class="form-group"><label for="password">Contraseña</label><input class="form-control"
+                    id="password" name="clave" type="password" placeholder="Mínimo 8 caracteres" minlength="8" maxlength="16"
+                    required></div>
+
+            <button class="btn btn--primary btn--pill" style="width:100%" type="submit">Crear cuenta</button>
+        </form>
+        </section>
+
+<footer class="home-footer">
+    <div class="footer-brand-block">
+        <a class="home-brand" href="../index.html"><span class="home-brand__symbol">V</span><span>VOYA</span></a>
+        <p>Si hay un destino, VOYA encuentra el camino.</p>
+    </div>
+    <div class="footer-column">
+        <h3>Explora</h3>
+        <a href="explorar.html">Destinos</a>
+        <a href="ofertas.html">Ofertas y experiencias</a>
+        <a href="favoritos.html">Mis favoritos</a>
+        <a href="itinerario.html">Itinerario</a>
+    </div>
+    <div class="footer-column">
+        <h3>Estamos para ayudarte</h3>
+        <a href="soporte.html">Centro de soporte</a>
+        <span>contacto@voya.co</span>
+        <span>+57 318 297 0125</span>
+        <span>Horario: Lun–Vie, 8:00 AM–5:00 PM</span>
+    </div>
+    <div class="footer-bottom"><span>© 2026 VOYA · Proyecto académico</span><span>Innovación • Descubrimiento • Experiencias</span></div>
+</footer>
+    </main>
+</div>
+
+    <!-- script -->
+    <script src="../js/utils/validar-formularios.js"></script>
+</body>
+</html>

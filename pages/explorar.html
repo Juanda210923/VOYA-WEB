@@ -1,0 +1,247 @@
+<!-- inicio de pagina -->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="VOYA: descubre destinos y planifica tu próximo viaje.">
+    <title>VOYA — Explorar destinos</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<!-- cuerpo/menu-->
+<body class="home-page">
+<div class="home-shell">
+    <aside class="home-sidebar" aria-label="Navegación principal">
+        <a class="home-brand" href="../index.html" aria-label="VOYA, inicio">
+            <span class="home-brand__symbol" aria-hidden="true">V</span><span>VOYA</span>
+        </a>
+        <nav class="home-nav">
+            <a class="home-nav__link" href="../index.html"><span aria-hidden="true">⌂</span>Inicio</a>
+            <a class="home-nav__link is-active" href="explorar.html" aria-current="page"><span aria-hidden="true">⌕</span>Explorar</a>
+            <a class="home-nav__link" href="ofertas.html"><span aria-hidden="true">◇</span>Ofertas</a>
+            <a class="home-nav__link" href="itinerario.html"><span aria-hidden="true">▤</span>Itinerario</a>
+            <a class="home-nav__link" href="favoritos.html"><span aria-hidden="true">♡</span>Favoritos</a>
+            <a class="home-nav__link" href="soporte.html"><span aria-hidden="true">?</span>Soporte</a>
+        </nav>
+        <div class="sidebar-note">
+            <span class="sidebar-note__route" aria-hidden="true">✳</span>
+            <p>Hay lugares que cambian tu manera de ver el mundo.</p>
+            <a href="explorar.html">Encuentra el tuyo <span aria-hidden="true">↗</span></a>
+        </div>
+    </aside>
+
+    <main class="home-main">
+        <header class="home-topbar">
+                <a class="home-topbar__mobile-brand" href="../index.html"><span class="home-brand__symbol">V</span> VOYA</a>
+                <div class="topbar-context"><span class="context-dot"></span> TUS VIAJES SOÑADOS</div>
+                <a class="topbar-account topbar-login-cta" href="login.html"><span class="topbar-avatar">☻</span><span>Iniciar sesión</span><span aria-hidden="true">↗</span></a>
+            </header>
+
+        <!-- sección #1-->
+        <section class="page-hero">
+            <div class="container"><span class="eyebrow">Tu próxima historia empieza aquí</span>
+                <h1>Descubre nuevos horizontes</h1>
+                <p>Explora destinos, encuentra inspiración y compara ideas para tu siguiente aventura.</p>
+            </div>
+        </section>
+
+        <!-- sección #2-->
+        <section class="section">
+            <div class="container">
+                <form class="search-box__form" id="search-form" action="explorar.html" method="get">
+                   
+                    <div class="search-box__field"><label class="search-box__label" for="q">Buscar destino</label><input
+                            class="search-box__input" id="q" name="destino" placeholder="Ej. Madrid, París, Cartagena">
+                    </div>
+
+                    <div class="search-box__field"><label class="search-box__label"
+                            for="category">Categoría</label><select class="search-box__input" id="category">
+                            <option value="todas">Todas las categorías</option>
+                            <option value="cultura">Historia y cultura</option>
+                            <option value="playa">Playa</option>
+                            <option value="naturaleza">Naturaleza</option>
+                            <option value="ciudades">Ciudades</option>
+                            <option value="deportes">Monumentos Deportivos</option>
+                        </select>
+                        </div>
+
+                    <div class="search-box__field"><label class="search-box__label"
+                            for="budget">Presupuesto</label><select class="search-box__input" id="budget">
+                            <option value="todos">Cualquier presupuesto</option>
+                            <option value="economico">Económico</option>
+                            <option value="moderado">Moderado</option>
+                            <option value="premium">Premium</option>
+                        </select>
+                        </div>
+
+                    <button class="btn btn--primary btn--pill" type="submit">Buscar</button>
+                </form>
+
+                <div class="filters">
+                    <button type="button" class="filter-pill active" data-categoria="todas">Todos</button>
+                    <button type="button" class="filter-pill" data-categoria="cultura">Cultura</button>
+                    <button type="button" class="filter-pill" data-categoria="playa">Playa</button>
+                    <button type="button" class="filter-pill" data-categoria="naturaleza">Naturaleza</button>
+                    <button type="button" class="filter-pill" data-categoria="ciudades">Ciudades</button>
+                    <button type="button" class="filter-pill" data-categoria="deportes">Monumentos Deportivos</button>
+                </div>
+
+                <div class="grid grid--3" id="destinos-grid">
+                    <article class="destination-card" data-nombre="Madrid España" data-categoria="cultura ciudades" data-presupuesto="moderado"><span class="zoom"><img class="destination-card__image"
+                            src="../img/cards/Madrid.jpg"
+                            alt="Madrid, España"></span>
+                        <div class="destination-card__body">
+                            <h3>Madrid, España</h3>
+                            <p class="destination-card__meta">Europa · Cultura y arquitectura</p>
+                            <p>Una capital llena de plazas, museos, gastronomía y rincones históricos.</p>
+                            <div class="card-row" style="margin-top:15px"><span class="stars">★★★★★</span><a
+                                    class="btn btn--primary btn--small" href="destino.html?id=madrid">Ver destino →</a></div>
+                        </div>
+                    </article>
+                    
+                    <article class="destination-card" data-nombre="Cartagena Colombia" data-categoria="playa cultura" data-presupuesto="moderado"><span class="zoom"><img class="destination-card__image"
+                            src="../img/cards/Cartagena.jpg"
+                            alt="Cartagena, Colombia"></span>
+                        <div class="destination-card__body">
+                            <h3>Cartagena, Colombia</h3>
+                            <p class="destination-card__meta">Caribe · Mar e historia</p>
+                            <p>Calles coloridas, arquitectura colonial y paisajes junto al mar.</p>
+                            <div class="card-row" style="margin-top:15px"><span class="stars">★★★⯨</span><a
+                                    class="btn btn--primary btn--small" href="destino.html?id=cartagena">Ver destino →</a></div>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-nombre="París Francia" data-categoria="cultura ciudades" data-presupuesto="premium"><span class="zoom"><img class="destination-card__image"
+                            src="../img/cards/Paris.jpg"
+                            alt="París, Francia"></span>
+                        <div class="destination-card__body">
+                            <h3>París, Francia</h3>
+                            <p class="destination-card__meta">Europa · Arte y gastronomía</p>
+                            <p>Una ciudad icónica con museos, monumentos y cafés encantadores.</p>
+                            <div class="card-row" style="margin-top:15px"><span class="stars">★★★★★</span><a
+                                    class="btn btn--primary btn--small" href="destino.html?id=paris">Ver destino →</a></div>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-nombre="Roma Italia" data-categoria="cultura ciudades" data-presupuesto="moderado"><span class="zoom"><img class="destination-card__image"
+                            src="../img/cards/Roma.jpg"
+                            alt="Paisaje costero italiano"></span>
+                        <div class="destination-card__body">
+                            <h3>Roma, Italia</h3>
+                            <p class="destination-card__meta">Europa · Historia</p>
+                            <p>Ruinas antiguas, plazas y una tradición gastronómica reconocida.</p>
+                            <div class="card-row" style="margin-top:15px"><span class="stars">★★★★★</span><a
+                                    class="btn btn--primary btn--small" href="destino.html?id=roma">Ver destino →</a></div>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-nombre="Ciudad de México" data-categoria="cultura ciudades" data-presupuesto="economico"><span class="zoom"><img class="destination-card__image"
+                            src="../img/cards/Mexico.jpg"
+                            alt="Panorámica urbana de Ciudad de México"></span>
+                        <div class="destination-card__body">
+                            <h3>Ciudad de México</h3>
+                            <p class="destination-card__meta">América · Cultura y sabores</p>
+                            <p>Museos, barrios llenos de vida y una gastronomía diversa.</p>
+                            <div class="card-row" style="margin-top:15px"><span class="stars">★★★★⯨</span><a
+                                    class="btn btn--primary btn--small" href="destino.html?id=ciudad-de-mexico">Ver destino →</a></div>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-nombre="Tokio Japón" data-categoria="cultura ciudades" data-presupuesto="premium"><span class="zoom"><img class="destination-card__image"
+                            src="../img/cards/Tokio.jpg"
+                            alt="Calle tradicional en Japón"></span>
+                        <div class="destination-card__body">
+                            <h3>Tokio, Japón</h3>
+                            <p class="destination-card__meta">Asia · Tradición y tecnología</p>
+                            <p>Una combinación fascinante de cultura, diseño y vida urbana.</p>
+                            <div class="card-row" style="margin-top:15px"><span class="stars">★★★★★</span><a
+                                    class="btn btn--primary btn--small" href="destino.html?id=tokio">Ver destino →</a></div>
+                        </div>
+                    </article>
+                                        <article class="destination-card" data-nombre="Moscú Rusia" data-categoria="cultura ciudades" data-presupuesto="moderado"><span class="zoom"><img class="destination-card__image"
+                            src="../img/cards/Moscu.jpg"
+                            alt="Moscú, Rusia"></span>
+                        <div class="destination-card__body">
+                            <h3>Moscú, Rusia</h3>
+                            <p class="destination-card__meta">Europa · Historia y arquitectura</p>
+                            <p>Catedrales históricas, plazas monumentales y una rica herencia cultural.</p>
+                            <div class="card-row" style="margin-top:15px"><span class="stars">★★★★★</span><a
+                                    class="btn btn--primary btn--small" href="destino.html?id=moscu">Ver destino →</a></div>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-nombre="Río de Janeiro Brasil" data-categoria="playa naturaleza" data-presupuesto="moderado"><span class="zoom"><img class="destination-card__image"
+                            src="../img/cards/Brasil.jpg"
+                            alt="Río de Janeiro, Brasil"></span>
+                        <div class="destination-card__body">
+                            <h3>Río de Janeiro, Brasil</h3>
+                            <p class="destination-card__meta">América · Playa y naturaleza</p>
+                            <p>Playas famosas, montañas verdes y el ritmo vibrante de Sudamérica.</p>
+                            <div class="card-row" style="margin-top:15px"><span class="stars">★★★★★</span><a
+                                    class="btn btn--primary btn--small" href="destino.html?id=rio-de-janeiro">Ver destino →</a></div>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-nombre="Toronto Canadá" data-categoria="ciudades cultura" data-presupuesto="premium"><span class="zoom"><img class="destination-card__image"
+                            src="../img/cards/Toronto.jpg"
+                            alt="Toronto, Canadá"></span>
+                        <div class="destination-card__body">
+                            <h3>Toronto, Canadá</h3>
+                            <p class="destination-card__meta">América · Ciudades y cultura</p>
+                            <p>Modernidad, diversidad cultural y vistas impresionantes junto al lago Ontario.</p>
+                            <div class="card-row" style="margin-top:15px"><span class="stars">★★★★⯨</span><a
+                                    class="btn btn--primary btn--small" href="destino.html?id=toronto">Ver destino →</a></div>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-nombre="Londres Reino Unido" data-categoria="cultura ciudades" data-presupuesto="premium"><span class="zoom"><img class="destination-card__image"
+                            src="../img/cards/Londres.jpg"
+                            alt="Londres, Reino Unido"></span>
+                        <div class="destination-card__body">
+                            <h3>Londres, Reino Unido</h3>
+                            <p class="destination-card__meta">Europa · Historia y ciudades</p>
+                            <p>Historia real, museos gratuitos y arquitectura moderna a orillas del Támesis.</p>
+                            <div class="card-row" style="margin-top:15px"><span class="stars">★★★★★</span><a
+                                    class="btn btn--primary btn--small" href="destino.html?id=londres">Ver destino →</a></div>
+                        </div>
+                    </article>
+                    
+                </div>
+                <div class="empty-state" id="sin-resultados" style="margin-top:28px" hidden>
+                    <div class="empty-state__icon">🔎</div>
+                    <h2 style="font-size:1.5rem">Sin resultados</h2>
+                    <p>Prueba con otro nombre, categoría o presupuesto.</p>
+                </div>
+                <p class="reviews-notice">Destinos 100% garantizados, entra y diviértete con los distintos viajes😃</p>
+            </div>
+        </section>
+
+<footer class="home-footer">
+    <div class="footer-brand-block">
+        <a class="home-brand" href="../index.html"><span class="home-brand__symbol">V</span><span>VOYA</span></a>
+        <p>Si hay un destino, VOYA encuentra el camino.</p>
+    </div>
+    <div class="footer-column">
+        <h3>Explora</h3>
+        <a href="explorar.html">Destinos</a>
+        <a href="ofertas.html">Ofertas y experiencias</a>
+        <a href="favoritos.html">Mis favoritos</a>
+        <a href="itinerario.html">Itinerario</a>
+    </div>
+    <div class="footer-column">
+        <h3>Estamos para ayudarte</h3>
+        <a href="soporte.html">Centro de soporte</a>
+        <span>contacto@voya.co</span>
+        <span>+57 318 297 0125</span>
+        <span>Horario: Lun–Vie, 8:00 AM–5:00 PM</span>
+    </div>
+    <div class="footer-bottom"><span>© 2026 VOYA · Proyecto académico</span><span>Innovación • Descubrimiento • Experiencias</span></div>
+</footer>
+    </main>
+</div>
+
+    <script src="../js/ui/filtro-destinos.js"></script>
+</body>
+</html>

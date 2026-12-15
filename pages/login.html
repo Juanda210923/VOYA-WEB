@@ -1,0 +1,86 @@
+<!-- inicio de pagina -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VOYA — Iniciar sesión</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<!-- cuerpo/menú -->
+ <body class="home-page">
+<div class="home-shell">
+    <aside class="home-sidebar" aria-label="Navegación principal">
+        <a class="home-brand" href="../index.html" aria-label="VOYA, inicio">
+            <span class="home-brand__symbol" aria-hidden="true">V</span><span>VOYA</span>
+        </a>
+        <nav class="home-nav">
+            <a class="home-nav__link" href="../index.html"><span aria-hidden="true">⌂</span>Inicio</a>
+            <a class="home-nav__link" href="explorar.html"><span aria-hidden="true">⌕</span>Explorar</a>
+            <a class="home-nav__link" href="ofertas.html"><span aria-hidden="true">◇</span>Ofertas</a>
+            <a class="home-nav__link" href="itinerario.html"><span aria-hidden="true">▤</span>Itinerario</a>
+            <a class="home-nav__link" href="favoritos.html"><span aria-hidden="true">♡</span>Favoritos</a>
+            <a class="home-nav__link" href="soporte.html"><span aria-hidden="true">?</span>Soporte</a>
+        </nav>
+        <div class="sidebar-note">
+            <span class="sidebar-note__route" aria-hidden="true">✳</span>
+            <p>Hay lugares que cambian tu manera de ver el mundo.</p>
+            <a href="explorar.html">Encuentra el tuyo <span aria-hidden="true">↗</span></a>
+        </div>
+    </aside>
+
+    <main class="home-main">
+        <header class="home-topbar">
+                <a class="home-topbar__mobile-brand" href="../index.html"><span class="home-brand__symbol">V</span> VOYA</a>
+                <div class="topbar-context"><span class="context-dot"></span> ENTRADA DE CUENTA</div>
+                <a class="topbar-account topbar-login-cta" href="../index.html"><span class="topbar-avatar">⌂</span><span>Inicio</span><span aria-hidden="true">↗</span></a>
+            </header>
+
+<section class="login-card">
+            
+            <!-- sección 1-->
+                <span class="eyebrow">Bienvenido de nuevo</span>
+        <h1>Tu próximo viaje te espera</h1>
+        <p>Inicia sesión para continuar explorando con VOYA.</p>
+        <form action="#" method="get" novalidate data-validar>
+            <div class="form-group"><label for="email">Correo electrónico</label><input class="form-control" id="email"
+                    type="email" name="correo" placeholder="tu@correo.com" required></div>
+
+            <div class="form-group"><label for="password">Contraseña</label><input class="form-control" id="password"
+                    type="password" name="clave" placeholder="Introduce tu contraseña" minlength="8" maxlength="16" required></div><button
+                class="btn btn--primary btn--pill" style="width:100%" type="submit">Iniciar sesión</button>
+        </form>
+
+        <div class="login-links"><a href="soporte.html">¿Olvidaste tu contraseña?</a><a href="registro.html">|Crear una
+                cuenta|</a></div>
+        </section>
+
+<footer class="home-footer">
+    <div class="footer-brand-block">
+        <a class="home-brand" href="../index.html"><span class="home-brand__symbol">V</span><span>VOYA</span></a>
+        <p>Si hay un destino, VOYA encuentra el camino.</p>
+    </div>
+    <div class="footer-column">
+        <h3>Explora</h3>
+        <a href="explorar.html">Destinos</a>
+        <a href="ofertas.html">Ofertas y experiencias</a>
+        <a href="favoritos.html">Mis favoritos</a>
+        <a href="itinerario.html">Itinerario</a>
+    </div>
+    <div class="footer-column">
+        <h3>Estamos para ayudarte</h3>
+        <a href="soporte.html">Centro de soporte</a>
+        <span>contacto@voya.co</span>
+        <span>+57 318 297 0125</span>
+        <span>Horario: Lun–Vie, 8:00 AM–5:00 PM</span>
+    </div>
+    <div class="footer-bottom"><span>© 2026 VOYA · Proyecto académico</span><span>Innovación • Descubrimiento • Experiencias</span></div>
+</footer>
+    </main>
+</div>
+
+    <!-- script -->
+    <script src="../js/utils/validar-formularios.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!-- inicio de pagina-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="VOYA: descubre destinos y planifica tu próximo viaje.">
+    <title>VOYA — España</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<!-- Cuerpo/menu -->
+<body class="home-page">
+<div class="home-shell">
+    <aside class="home-sidebar" aria-label="Navegación principal">
+        <a class="home-brand" href="../index.html" aria-label="VOYA, inicio">
+            <span class="home-brand__symbol" aria-hidden="true">V</span><span>VOYA</span>
+        </a>
+        <nav class="home-nav">
+            <a class="home-nav__link" href="../index.html"><span aria-hidden="true">⌂</span>Inicio</a>
+            <a class="home-nav__link" href="explorar.html"><span aria-hidden="true">⌕</span>Explorar</a>
+            <a class="home-nav__link" href="ofertas.html"><span aria-hidden="true">◇</span>Ofertas</a>
+            <a class="home-nav__link" href="itinerario.html"><span aria-hidden="true">▤</span>Itinerario</a>
+            <a class="home-nav__link" href="favoritos.html"><span aria-hidden="true">♡</span>Favoritos</a>
+            <a class="home-nav__link" href="soporte.html"><span aria-hidden="true">?</span>Soporte</a>
+        </nav>
+        <div class="sidebar-note">
+            <span class="sidebar-note__route" aria-hidden="true">✳</span>
+            <p>Hay lugares que cambian tu manera de ver el mundo.</p>
+            <a href="explorar.html">Encuentra el tuyo <span aria-hidden="true">↗</span></a>
+        </div>
+    </aside>
+
+    <main class="home-main">
+        <header class="home-topbar">
+                <a class="home-topbar__mobile-brand" href="../index.html"><span class="home-brand__symbol">V</span> VOYA</a>
+                <div class="topbar-context"><span class="context-dot"></span> INFORMACIÓN DEL DESTINO</div>
+                <a class="topbar-account topbar-login-cta" href="login.html"><span class="topbar-avatar">☻</span><span>Iniciar sesión</span><span aria-hidden="true">↗</span></a>
+            </header>
+
+            
+        <!-- sección #1-->
+        <section class="page-hero">
+            <div class="container">
+                    <div class="breadcrumbs"><a href="../index.html">Inicio</a> / <a href="explorar.html">Explorar</a> / <span id="crumb-name">España</span></div><span class="eyebrow">Detalle del destino</span>
+                <div class="dest-head">
+                    <img id="dest-flag" src="https://flagcdn.com/es.svg" alt="Bandera de España" width="72" height="48">
+                    <h1 id="dest-name">España</h1>
+                    <span class="heart" aria-label="Favorito">📌</span>
+                </div>
+                <p id="dest-intro">Historia, arquitectura y cultura en uno de los destinos más visitados de Europa.</p>
+            </div>
+        </section>
+
+        <!-- sección #2-->
+        <section class="section">
+            <div class="container">
+                <div class="destination-detail">
+                    <div><span class="zoom zoom--detail"><img class="destination-detail__image" id="dest-image"
+                            src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1200&q=85"
+                            alt="Vista urbana de Madrid"></span>
+                        <div class="info-card" style="margin-top:22px">
+                            <h2 style="font-size:1.5rem">Sobre este destino</h2>
+                            <p id="dest-about">Descubre la historia y los espacios monumentales de Madrid.</p>
+                            <div class="dest-actions">
+                                <button class="btn btn--primary btn--small" id="btn-fav" type="button" aria-pressed="false">♥️ Añadir a favoritos</button> 
+                                <button class="btn btn--primary btn--small" id="btn-itinerary" type="button">📋 Añadir a la lista</button>
+                            </div>
+                            
+                            <div class="form-group" style="margin-top:14px">
+    <label for="dia-destino">Día de la visita</label>
+    
+    <input type="date" id="dia-destino" class="form-control">
+</div>
+
+<div class="form-group">
+    <label for="hora-destino">Hora</label>
+    
+    <input type="time" id="hora-destino" class="form-control" value="06:00">
+</div>
+                        </div>
+ <br>
+    <!-- sección 3: Mapa-->
+                        <div class="info-card">
+                            <span class="eyebrow">Ubicación geográfica</span>
+                            <h3>Mapa del destino</h3>
+                            <div class="map-box" id="dest-map" role="img" aria-label="Mapa de ubicación del destino">
+                                <div class="map-box__placeholder">
+                                    <span class="map-box__pin" aria-hidden="true">📍</span>
+                                    <strong id="map-place">Madrid, España</strong>
+                                    <small id="map-coords">40.4168° N, 3.7038° O</small>
+                                </div>
+                            </div>
+                            <p class="map-note" id="map-note">El mapa se cargará con las coordenadas del destino.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="info-card"><span class="eyebrow">Información global </span>
+                            <h3>Datos del destino</h3>
+                            <ul class="info-list">
+                                <li><span>Capital del país</span><strong id="dest-capital">Madrid</strong></li>
+                                <li><span>Región</span><strong id="dest-region">Europa</strong></li>
+                                <li><span>Subregión</span><strong id="dest-subregion">Europa meridional</strong></li>
+                                <li><span>Población</span><strong id="dest-population">47.519.628</strong></li>
+                                <li><span>Idiomas</span><strong id="dest-languages">Español</strong></li>
+                                <li><span>Moneda</span><strong id="dest-currency">Euro (€)</strong></li>
+                                
+                            </ul>
+                            <p class="map-note" id="country-status" role="status"></p>
+                        </div>
+<br>
+  <!-- Tarjeta de clima y pronosticos-->
+                        <div class="info-card" id="weather-card">
+                            <h3>Clima y recomendaciones</h3>
+                            <p>☀️ Temperatura actual: <span id="weather-temp">22 °C</span></p>
+                            <p>🍃 Viento: <span id="weather-wind">12 km/h</span></p>
+                            <p>🌧️ Probabilidad de lluvia: <span id="weather-rain">10 %</span></p>
+                            <p class="map-note" id="weather-status" role="status" aria-live="polite"></p>
+
+<!-- agenda semanal: días contados -->
+                            <h4 class="forecast-title">📅 Pronóstico</h4>
+                            <div class="forecast" id="weather-forecast">
+                                <div class="forecast__day">
+                                    <span class="forecast__name">Lun</span>
+                                    <span class="forecast__icon" aria-hidden="true">☀️</span>
+                                    <strong class="forecast__max">26°</strong>
+                                    <span class="forecast__min">15°</span>
+                                </div>
+                                <div class="forecast__day">
+                                    <span class="forecast__name">Mar</span>
+                                    <span class="forecast__icon" aria-hidden="true">⛅</span>
+                                    <strong class="forecast__max">24°</strong>
+                                    <span class="forecast__min">14°</span>
+                                </div>
+                                <div class="forecast__day">
+                                    <span class="forecast__name">Mié</span>
+                                    <span class="forecast__icon" aria-hidden="true">🌧️</span>
+                                    <strong class="forecast__max">22°</strong>
+                                    <span class="forecast__min">13°</span>
+                                </div>
+                                <div class="forecast__day">
+                                    <span class="forecast__name">Jue</span>
+                                    <span class="forecast__icon" aria-hidden="true">☀️</span>
+                                    <strong class="forecast__max">25°</strong>
+                                    <span class="forecast__min">14°</span>
+                                </div>
+                                <div class="forecast__day">
+                                    <span class="forecast__name">Vie</span>
+                                    <span class="forecast__icon" aria-hidden="true">⛅</span>
+                                    <strong class="forecast__max">23°</strong>
+                                    <span class="forecast__min">13°</span>
+                                </div>
+                            </div>
+
+                            <p class="map-note">Consulta el pronóstico actualizado antes de salir en la app o página web.</p>
+                        </div>
+
+                        <a class="btn btn--primary btn--pill" href="explorar.html">← Volver a explorar</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <!-- pie de pagina-->
+<footer class="home-footer">
+    <div class="footer-brand-block">
+        <a class="home-brand" href="../index.html"><span class="home-brand__symbol">V</span><span>VOYA</span></a>
+        <p>Si hay un destino, VOYA encuentra el camino.</p>
+    </div>
+    <div class="footer-column">
+        <h3>Explora</h3>
+        <a href="explorar.html">Destinos</a>
+        <a href="ofertas.html">Ofertas y experiencias</a>
+        <a href="favoritos.html">Mis favoritos</a>
+        <a href="itinerario.html">Itinerario</a>
+    </div>
+    <div class="footer-column">
+        <h3>Estamos para ayudarte</h3>
+        <a href="soporte.html">Centro de soporte</a>
+        <span>contacto@voya.co</span>
+        <span>+57 318 297 0125</span>
+        <span>Horario: Lun–Vie, 8:00 AM–5:00 PM</span>
+    </div>
+    <div class="footer-bottom"><span>© 2026 VOYA · Proyecto académico</span><span>Innovación • Descubrimiento • Experiencias</span></div>
+</footer>
+    </main>
+</div>
+
+    <!-- script -->
+    <script src="../js/config.js"></script>
+    <script src="../js/templates/Destinos-catalogo.js"></script>
+    <script src="../js/templates/Destino-funcional.js"></script>
+    <script src="../js/api/Geolocalizador.js"></script>
+    <script src="../js/api/weather.js"></script>
+    <script src="../js/api/paises.js"></script>
+    <script src="../js/ui/clima-ui.js"></script>
+    <script src="../js/api/destino.js"></script>
+      <script src="../js/services/storage-itinerario.js"></script>
+    <script type="module" src="../js/services/boton-favorito.js"></script>
+</body>
+</html>

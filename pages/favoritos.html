@@ -1,0 +1,98 @@
+<!-- inicio de pagina -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="VOYA: descubre destinos y planifica tu próximo viaje.">
+    <title>VOYA — Favoritos</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<!-- cuerpo/menu-->
+<body class="home-page">
+<div class="home-shell">
+    <aside class="home-sidebar" aria-label="Navegación principal">
+        <a class="home-brand" href="../index.html" aria-label="VOYA, inicio">
+            <span class="home-brand__symbol" aria-hidden="true">V</span><span>VOYA</span>
+        </a>
+        <nav class="home-nav">
+            <a class="home-nav__link" href="../index.html"><span aria-hidden="true">⌂</span>Inicio</a>
+            <a class="home-nav__link" href="explorar.html"><span aria-hidden="true">⌕</span>Explorar</a>
+            <a class="home-nav__link" href="ofertas.html"><span aria-hidden="true">◇</span>Ofertas</a>
+            <a class="home-nav__link" href="itinerario.html"><span aria-hidden="true">▤</span>Itinerario</a>
+            <a class="home-nav__link is-active" href="favoritos.html" aria-current="page"><span aria-hidden="true">♡</span>Favoritos</a>
+            <a class="home-nav__link" href="soporte.html"><span aria-hidden="true">?</span>Soporte</a>
+        </nav>
+        <div class="sidebar-note">
+            <span class="sidebar-note__route" aria-hidden="true">✳</span>
+            <p>Hay lugares que cambian tu manera de ver el mundo.</p>
+            <a href="explorar.html">Encuentra el tuyo <span aria-hidden="true">↗</span></a>
+        </div>
+    </aside>
+
+    <main class="home-main">
+        <header class="home-topbar">
+                <a class="home-topbar__mobile-brand" href="../index.html"><span class="home-brand__symbol">V</span> VOYA</a>
+                <div class="topbar-context"><span class="context-dot"></span> TU LISTA DE FAVORITOS</div>
+                <a class="topbar-account topbar-login-cta" href="login.html"><span class="topbar-avatar">☻</span><span>Iniciar sesión</span><span aria-hidden="true">↗</span></a>
+            </header>
+
+            
+        <!-- sección #1-->
+        <section class="page-hero">
+            <div class="container"><span class="eyebrow">Tu colección de viajes</span>
+                <h1>Tus lugares favoritos en un solo espacio.</h1>
+                <p>Reúne aquí la inspiración para tus próximas aventuras y vuelve a consultar los lugares que te
+                    interesan.</p>
+            </div>
+        </section>
+
+        <!-- sección #2-->
+        <section class="section">
+           <!-- contenedor de tarjetas-->
+            <div class="container">
+                <div class="grid grid--3" id="favorites-container"></div>
+
+                <div class="empty-state" id="favorites-empty" style="margin-top:28px">
+                    <div class="empty-state__icon">♥️</div>
+                    <h2 style="font-size:1.5rem">Tu lista, a tu manera</h2>
+                    <p>Guarda tus destinos favoritos para que no te pierdas ninguna ofertas.📍✅.</p><a
+                        class="btn btn--primary btn--pill" style="margin-top:18px" href="explorar.html">Explorar
+                        destinos</a>
+                </div>
+            </div>
+        </section>
+
+<footer class="home-footer">
+    <div class="footer-brand-block">
+        <a class="home-brand" href="../index.html"><span class="home-brand__symbol">V</span><span>VOYA</span></a>
+        <p>Si hay un destino, VOYA encuentra el camino.</p>
+    </div>
+    <div class="footer-column">
+        <h3>Explora</h3>
+        <a href="explorar.html">Destinos</a>
+        <a href="ofertas.html">Ofertas y experiencias</a>
+        <a href="favoritos.html">Mis favoritos</a>
+        <a href="itinerario.html">Itinerario</a>
+    </div>
+    <div class="footer-column">
+        <h3>Estamos para ayudarte</h3>
+        <a href="soporte.html">Centro de soporte</a>
+        <span>contacto@voya.co</span>
+        <span>+57 318 297 0125</span>
+        <span>Horario: Lun–Vie, 8:00 AM–5:00 PM</span>
+    </div>
+    <div class="footer-bottom"><span>© 2026 VOYA · Proyecto académico</span><span>Innovación • Descubrimiento • Experiencias</span></div>
+</footer>
+    </main>
+</div>
+
+    <!-- script -->
+    <script type="module">
+        import { renderFavorites } from '../js/pages/favorites.js';
+
+        renderFavorites(); window.addEventListener('storage-favoritos', renderFavorites);
+    </script>
+</body>
+</html>

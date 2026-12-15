@@ -1,7 +1,6 @@
 <!-- inicio de página -->
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,30 +9,37 @@
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 
-<!-- cuerpo-->
-<body>
-    <header class="header">
-        <div class="header__container">
-            <a class="header__brand" href="../index.html"><span class="brand-mark"
-                    aria-hidden="true">✈</span><span>VOYA</span></a>
-            <nav class="nav" aria-label="Navegación principal">
-                <ul class="nav__list">
-                    <li><a class="nav__link" href="../index.html">Inicio</a></li>
-                    <li><a class="nav__link" href="explorar.html">Explorar</a></li>
-                    <li><a class="nav__link" href="ofertas.html">Ofertas</a></li>
-                    <li><a class="nav__link" href="favoritos.html">Favoritos</a></li>
-                    <li><a class="nav__link" href="itinerario.html">Itinerario</a></li>
-                    <li><a class="nav__link active" href="soporte.html">Soporte</a></li>
-                </ul>
-            </nav>
-            <div class="header__actions"><a class="btn btn--pill btn--primary" href="login.html">Iniciar sesión</a>
-            </div>
+<!-- cuerpo/menu -->
+<body class="home-page">
+<div class="home-shell">
+    <aside class="home-sidebar" aria-label="Navegación principal">
+        <a class="home-brand" href="../index.html" aria-label="VOYA, inicio">
+            <span class="home-brand__symbol" aria-hidden="true">V</span><span>VOYA</span>
+        </a>
+        <nav class="home-nav">
+            <a class="home-nav__link" href="../index.html"><span aria-hidden="true">⌂</span>Inicio</a>
+            <a class="home-nav__link" href="explorar.html"><span aria-hidden="true">⌕</span>Explorar</a>
+            <a class="home-nav__link" href="ofertas.html"><span aria-hidden="true">◇</span>Ofertas</a>
+            <a class="home-nav__link" href="itinerario.html"><span aria-hidden="true">▤</span>Itinerario</a>
+            <a class="home-nav__link" href="favoritos.html"><span aria-hidden="true">♡</span>Favoritos</a>
+            <a class="home-nav__link is-active" href="soporte.html" aria-current="page"><span aria-hidden="true">?</span>Soporte</a>
+        </nav>
+        <div class="sidebar-note">
+            <span class="sidebar-note__route" aria-hidden="true">✳</span>
+            <p>Hay lugares que cambian tu manera de ver el mundo.</p>
+            <a href="explorar.html">Encuentra el tuyo <span aria-hidden="true">↗</span></a>
         </div>
-    </header>
+    </aside>
 
-    <!-- secciones -->
-    <main>
-        <!-- sección #1-->
+    <main class="home-main">
+        <header class="home-topbar">
+                <a class="home-topbar__mobile-brand" href="../index.html"><span class="home-brand__symbol">V</span> VOYA</a>
+                <div class="topbar-context"><span class="context-dot"></span> SERVICIO AL CLIENTE</div>
+                <a class="topbar-account topbar-login-cta" href="login.html"><span class="topbar-avatar">☻</span><span>Iniciar sesión</span><span aria-hidden="true">↗</span></a>
+            </header>
+
+            
+        <!-- sección 1-->
         <section class="page-hero">
             <div class="container"><span class="eyebrow">Estamos contigo</span>
                 <h1>¿Cómo podemos ayudarte?</h1>
@@ -41,7 +47,7 @@
             </div>
         </section>
 
-        <!-- sección #2 -->
+        <!-- sección 2 -->
         <section class="section">
             <div class="container">
                 <div class="form-layout">
@@ -61,7 +67,7 @@
                         <div class="info-card">
                             <h3>👩‍💼 Asistente de viaje</h3>
                             <p>En una futura versión, el asistente podrá ayudarte con preguntas sobre rutas, destinos y.</p><span class="badge"
-                                style="background:var(--gold-light);color:#7d5b06;margin-top:12px">próximamente...</span>
+                                style="margin-top:12px">próximamente...</span>
                         </div>
                     </div>
                     
@@ -88,13 +94,13 @@
                             <button class="btn btn--primary btn--pill" type="submit">Enviar consulta</button>
                             <p class="form-estado" hidden>✔ Consulta enviada exitosamente.</p>
                         </form>
-                        <p class="notice">Recuerda estar pendiente En tu correo y llenar los datos correctamente.💼</p>
+                        <p class="reviews-notice">Recuerda estar pendiente En tu correo y llenar los datos correctamente.💼</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- sección #3 -->
+        <!-- sección 3 -->
         <section class="section section--cream">
             <div class="container faq">
                 <div class="section-heading"><span class="eyebrow">Preguntas frecuentes</span>
@@ -118,41 +124,31 @@
                 </details>
             </div>
         </section>
-    </main>
 
-    <!-- pie de pagina -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer__grid">
-                <div><a class="header__brand" href="../index.html"><span class="brand-mark">✈</span><span
-                            style="color:#fff">VOYA</span></a>
-                    <p style="margin-top:16px">Si hay un destino, VOYA encuentra el camino. Descubre lugares, organiza
-                        ideas y encuentra inspiración para tu próximo viaje.</p>
-                </div>
-                <div>
-                    <h3>Explorar y descubre</h3>
-                    <ul class="footer__links">
-                        <li><a href="explorar.html">Destinos turísticos</a></li>
-                        <li><a href="ofertas.html">Ofertas y experiencias</a></li>
-                        <li><a href="favoritos.html">Tus favoritos</a></li>
-                        <li><a href="soporte.html">Centro de soporte</a></li>
-                        <li><a href="login.html">Iniciar sesión</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Centro de ayudas</h3>
-                    <ul class="footer__links">
-                        <li>Horario de atención: Lun–Vie, 8:00 AM - 5:00 PM</li>
-                        <li>Correo:  contacto@Voya.co</li>
-                    <li>WhatsApp: +57 318 2970125</li>
-                    <li>Teléfono: </li>
-                    </ul>
-            </div>
-            <div class="footer__bottom"><span>© 2026 VOYA · Proyecto académico</span><span>Innovación · Tecnología ·
-                    Soluciones</span></div>
-        </div>
-    </footer>
-    
+<footer class="home-footer">
+    <div class="footer-brand-block">
+        <a class="home-brand" href="../index.html"><span class="home-brand__symbol">V</span><span>VOYA</span></a>
+        <p>Si hay un destino, VOYA encuentra el camino.</p>
+    </div>
+    <div class="footer-column">
+        <h3>Explora</h3>
+        <a href="explorar.html">Destinos</a>
+        <a href="ofertas.html">Ofertas y experiencias</a>
+        <a href="favoritos.html">Mis favoritos</a>
+        <a href="itinerario.html">Itinerario</a>
+    </div>
+    <div class="footer-column">
+        <h3>Estamos para ayudarte</h3>
+        <a href="soporte.html">Centro de soporte</a>
+        <span>contacto@voya.co</span>
+        <span>+57 318 297 0125</span>
+        <span>Horario: Lun–Vie, 8:00 AM–5:00 PM</span>
+    </div>
+    <div class="footer-bottom"><span>© 2026 VOYA · Proyecto académico</span><span>Innovación • Descubrimiento • Experiencias</span></div>
+</footer>
+    </main>
+</div>
+
     <!-- script -->
     <script src="../js/utils/validar-formularios.js"></script>
 </body>

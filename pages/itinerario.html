@@ -1,0 +1,133 @@
+<!-- inicio de pagina -->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="VOYA: descubre destinos y planifica tu próximo viaje.">
+    <title>VOYA — Mi itinerario</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<!-- cuerpo/menu-->
+    <body class="home-page">
+<div class="home-shell">
+    <aside class="home-sidebar" aria-label="Navegación principal">
+        <a class="home-brand" href="../index.html" aria-label="VOYA, inicio">
+            <span class="home-brand__symbol" aria-hidden="true">V</span><span>VOYA</span>
+        </a>
+        <nav class="home-nav">
+            <a class="home-nav__link" href="../index.html"><span aria-hidden="true">⌂</span>Inicio</a>
+            <a class="home-nav__link" href="explorar.html"><span aria-hidden="true">⌕</span>Explorar</a>
+            <a class="home-nav__link" href="ofertas.html"><span aria-hidden="true">◇</span>Ofertas</a>
+            <a class="home-nav__link is-active" href="itinerario.html" aria-current="page"><span aria-hidden="true">▤</span>Itinerario</a>
+            <a class="home-nav__link" href="favoritos.html"><span aria-hidden="true">♡</span>Favoritos</a>
+            <a class="home-nav__link" href="soporte.html"><span aria-hidden="true">?</span>Soporte</a>
+        </nav>
+        <div class="sidebar-note">
+            <span class="sidebar-note__route" aria-hidden="true">✳</span>
+            <p>Hay lugares que cambian tu manera de ver el mundo.</p>
+            <a href="explorar.html">Encuentra el tuyo <span aria-hidden="true">↗</span></a>
+        </div>
+    </aside>
+
+    <main class="home-main">
+        <header class="home-topbar">
+                <a class="home-topbar__mobile-brand" href="../index.html"><span class="home-brand__symbol">V</span> VOYA</a>
+                <div class="topbar-context"><span class="context-dot"></span> ORGANIZA TUS VIAJES</div>
+                <a class="topbar-account topbar-login-cta" href="login.html"><span class="topbar-avatar">☻</span><span>Iniciar sesión</span><span aria-hidden="true">↗</span></a>
+            </header>
+
+            
+        <!-- sección 1-->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Mi itinerario</h1>
+                <p>Organiza y controla tu lista de viajes deseados.📘📌</p>
+            </div>
+        </section>
+
+        <!-- sección 2-->
+        <section class="section">
+            <div class="container itinerary">
+                <div>
+                    <!-- Paso 1: datos del viaje -->
+                    <form class="form-panel" id="trip-form" novalidate data-validar data-conservar >
+                        <h2>Tu viaje</h2>
+                        <div class="form-group">
+                            <label for="trip-destination">Destino</label>
+                            <input class="form-control" id="trip-destination" name="destino" placeholder="Ej. Cartagena" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="trip-start">Fecha de inicio</label>
+                            <input class="form-control" id="trip-start" name="inicio" type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="trip-end">Fecha de regreso</label>
+                            <input class="form-control" id="trip-end" name="fin" type="date" required>
+                        </div>
+                        <button class="btn btn--primary btn--pill" type="submit">Guardar viaje</button>
+                    </form>
+
+                    <!-- Nueva actividades -->
+                    <form class="form-panel" id="activity-form" novalidate data-validar data-conservar >
+                        <h2>Nueva actividad</h2>
+                        <div class="form-group">
+                            <label for="activity-day">Día</label>
+                            <select class="form-control" id="activity-day" name="dia" required>
+                                <option value="">Primero guarda tu viaje</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="activity-time">Hora</label>
+                            <input class="form-control" id="activity-time" name="hora" type="time" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="activity-name">Actividad</label>
+                            <input class="form-control" id="activity-name" name="actividad" maxlength="100" placeholder="Ej. Recorrer la ciudad amurallada" required>
+                        </div>
+                        <button class="btn btn--primary btn--pill" type="submit">Agregar actividad</button>
+                    </form>
+                </div>
+
+       <!--Cuadro de viajes -->
+                <section aria-labelledby="plan-title">
+                    <h2 id="plan-title">Plan de viaje</h2>
+                    <div class="empty-state" id="itinerary-empty">
+                        <p>Aún no hay actividades. Guarda tu viaje y agrega la primera.</p>
+                    </div>
+                    <div id="itinerary-list" aria-live="polite"></div>
+                </section>
+            </div>
+        </section>
+
+<footer class="home-footer">
+    <div class="footer-brand-block">
+        <a class="home-brand" href="../index.html"><span class="home-brand__symbol">V</span><span>VOYA</span></a>
+        <p>Si hay un destino, VOYA encuentra el camino.</p>
+    </div>
+    <div class="footer-column">
+        <h3>Explora</h3>
+        <a href="explorar.html">Destinos</a>
+        <a href="ofertas.html">Ofertas y experiencias</a>
+        <a href="favoritos.html">Mis favoritos</a>
+        <a href="itinerario.html">Itinerario</a>
+    </div>
+    <div class="footer-column">
+        <h3>Estamos para ayudarte</h3>
+        <a href="soporte.html">Centro de soporte</a>
+        <span>contacto@voya.co</span>
+        <span>+57 318 297 0125</span>
+        <span>Horario: Lun–Vie, 8:00 AM–5:00 PM</span>
+    </div>
+    <div class="footer-bottom"><span>© 2026 VOYA · Proyecto académico</span><span>Innovación • Descubrimiento • Experiencias</span></div>
+</footer>
+    </main>
+</div>
+
+    <!-- script -->
+    <script src="../js/utils/validar-formularios.js"></script>
+    <script src="../js/pages/itinerario.js"></script>
+</body>
+</html>
