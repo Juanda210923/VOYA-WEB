@@ -1,0 +1,216 @@
+<!-- inicio de pagina -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="VOYA: descubre destinos y cumple tus sueños.">
+    <meta name="theme-color" content="#101719">
+    <title>VOYA — Descubre nuevos horizontes</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head> 
+
+      <!-- Cuerpo/menu -->
+<body class="home-page index-page">
+    <div class="home-shell">
+        <aside class="home-sidebar" aria-label="Navegación principal">
+            <a class="home-brand" href="index.html" aria-label="VOYA, inicio">
+                <span class="home-brand__symbol" aria-hidden="true">V</span>
+                <span>VOYA</span>
+            </a>
+            
+            <nav class="home-nav">
+                <a class="home-nav__link is-active" href="index.html" aria-current="page"><span aria-hidden="true">⌂</span>Inicio</a>
+                <a class="home-nav__link" href="pages/explorar.html"><span aria-hidden="true">⌕</span>Explorar</a>
+                <a class="home-nav__link" href="pages/ofertas.html"><span aria-hidden="true">◇</span>Ofertas</a>
+                <a class="home-nav__link" href="pages/itinerario.html"><span aria-hidden="true">▤</span>Itinerario</a>
+                <a class="home-nav__link" href="pages/favoritos.html"><span aria-hidden="true">♡</span>Favoritos</a>
+                <a class="home-nav__link" href="pages/soporte.html"><span aria-hidden="true">?</span>Soporte</a>
+            </nav>
+
+            <div class="sidebar-note">
+                <span class="sidebar-note__route" aria-hidden="true">✳</span>
+                <p>Hay lugares que cambian tu manera de ver el mundo.</p>
+                <a href="pages/explorar.html">Encuentra el tuyo <span aria-hidden="true">↗</span></a>
+            </div>
+        </aside>
+        
+        
+        <!-- secciones -->
+        <main class="home-main">
+            <header class="home-topbar">
+                <a class="home-topbar__mobile-brand" href="index.html"><span class="home-brand__symbol">V</span> VOYA</a>
+                <div class="topbar-context"><span class="context-dot"></span> UN MUNDO POR DESCUBRIR</div>
+                <a class="topbar-account topbar-login-cta" href="pages/login.html"><span class="topbar-avatar">☻</span><span>Iniciar sesión</span><span aria-hidden="true">↗</span></a>
+            </header>
+
+        <!-- sección 1-->
+            <section class="home-hero" aria-labelledby="hero-title">
+                <div class="hero-image" ><img src="img/cards/Inicio.jpg" alt="Arquitectura y costa caribeña de Cartagena" loading="lazy"></div>
+                <div class="hero-shade"></div>
+                <div class="hero-content">
+                    <span class="hero-kicker"><span aria-hidden="true">✳</span> VIAJAR ES DESCUBRIR</span>
+                    <h1 id="hero-title">Descubre<br>nuevos <em>horizontes.</em></h1>
+                    <p>Hay historias que empiezan cuando eliges un destino. Encuentra la tuya con VOYA.</p>
+                    <div class="hero-actions">
+                        <a class="voya-button voya-button--coral" href="pages/explorar.html">Explorar destinos <span aria-hidden="true">↗</span></a>
+                        <a class="hero-text-link" href="#destinos">Ver inspiración <span aria-hidden="true">↓</span></a>
+                    </div>
+                </div>
+                <div class="hero-index"><span>01</span><i></i><span>03</span></div>
+                <div class="hero-caption"><span>PERÚ</span><strong>Machu Picchu</strong><span>13°09′S · 72°32′W</span></div>
+            </section>
+
+        <!-- sección 2 -->
+            <section class="travel-search" aria-label="Buscar un viaje">
+                <form class="travel-search__form" action="pages/explorar.html" method="get">
+                    <label class="travel-field travel-field--destination" for="destination">
+                        <span class="travel-field__icon" aria-hidden="true">⌕</span>
+                        <span class="travel-field__content"><span class="travel-field__label">DESTINO</span>
+                        <input class="search-box__input" id="destination" name="destino" placeholder="¿A dónde quieres ir?"></span>
+                    </label>
+                    <label class="travel-field" for="dates">
+                        <span class="travel-field__icon" aria-hidden="true">▦</span>
+                        <span class="travel-field__content"><span class="travel-field__label">FECHAS</span>
+                        <input type="date" class="search-box__input" id="dates" name="fecha"></span>
+                    </label>
+                    <div class="travel-field travel-field--people">
+                        <span class="travel-field__icon" aria-hidden="true">♧</span>
+                        <span class="travel-field__content">
+                            <label class="travel-field__label" for="travelers">VIAJEROS</label>
+                            <select class="search-box__input" id="travelers" name="viajeros" aria-controls="family-counter" aria-expanded="false">
+                                <option value="1" selected>1 viajero</option>
+                                <option value="2">2 viajeros</option>
+                                <option value="familia">Familia</option>
+                            </select>
+                        </span>
+                        <div class="travelers-counter" id="family-counter" role="group" aria-label="Número de personas de la familia" hidden>
+                            <button class="counter-btn" id="family-minus" type="button" aria-label="Quitar una persona">−</button>
+                            <output class="counter-value" id="family-count" aria-live="polite">3</output>
+                            <button class="counter-btn" id="family-plus" type="button" aria-label="Agregar una persona">+</button>
+                        </div>
+                        <input type="hidden" id="travelers-total" name="num_viajeros" value="1">
+                    </div>
+                    <button class="voya-button voya-button--coral travel-search__submit" type="submit">Buscar <span aria-hidden="true">↗</span></button>
+                </form>
+            </section>
+
+        <!-- sección 3 -->
+            <section class="home-section destinations-section" id="destinos" aria-labelledby="destinations-title">
+                <div class="section-topline">
+                    <div>
+                        <span class="section-kicker">SELECCIÓN VOYA</span>
+                        <h2 id="destinations-title">Lugares que dejan huella<span>.</span></h2>
+                    </div>
+                    <a class="section-link" href="pages/explorar.html">Ver todos los destinos <span aria-hidden="true">↗</span></a>
+                </div>
+
+                <div class="destination-grid">
+                    <article class="voya-destination-card">
+                        <a href="pages/destino.html?id=cartagena" class="destination-visual">
+                            <img src="img/cards/Cartagena.jpg" alt="Arquitectura y costa caribeña de Cartagena" loading="lazy">
+                            <span class="destination-number">CO</span><span class="destination-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="destination-info"><div><h3>Cartagena</h3><p>Historia, color y Caribe</p></div><span class="destination-country">COLOMBIA</span></div>
+                    </article>
+                    <article class="voya-destination-card">
+                        <a href="pages/destino.html?id=madrid" class="destination-visual">
+                            <img src="img/cards/Madrid.jpg" alt="Panorámica urbana de Madrid" loading="lazy">
+                            <span class="destination-number">ES</span><span class="destination-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="destination-info"><div><h3>Madrid</h3><p>Ritmo, arte y arquitectura</p></div><span class="destination-country">ESPAÑA</span></div>
+                    </article>
+                    <article class="voya-destination-card">
+                        <a href="pages/destino.html?id=paris" class="destination-visual">
+                            <img src="img/cards/Paris.jpg" alt="Torre Eiffel al atardecer en París" loading="lazy">
+                            <span class="destination-number">FR</span><span class="destination-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="destination-info"><div><h3>París</h3><p>Detalles que inspiran</p></div><span class="destination-country">FRANCIA</span></div>
+                    </article>
+                </div>
+            </section>
+
+        <!-- sección 4 -->
+            <section class="home-lower-grid" aria-label="Más formas de viajar">
+                <article class="experience-panel">
+                    <span class="section-kicker">TU VIAJE, A TU MANERA</span>
+                    <h2>El siguiente capítulo<br>lo eliges tú.</h2>
+                    <p>Guarda lugares, reúne ideas y convierte cada descubrimiento en parte de tu próxima ruta.</p>
+                    <a class="voya-button voya-button--outline" href="pages/itinerario.html">Organizar mi itinerario <span aria-hidden="true">↗</span></a>
+                </article>
+                <a class="offer-feature" href="pages/ofertas.html">
+                    <img src="img/cards/Final.jpg" alt="Vista de la arquitectura de París" loading="lazy">
+                    <span class="offer-feature__veil"></span>
+                    <span class="offer-feature__tag">RUTAS QUE INSPIRAN</span>
+                    <span class="offer-feature__copy"><small>DESCUBRE NUEVAS EXPERIENCIAS</small><strong>Europa<br>te espera.</strong><span>Explorar ofertas ↗</span></span>
+                </a>
+            </section>
+
+        <!-- sección 5-->
+            <section class="category-strip" aria-label="Tipos de experiencias">
+                <div><span class="section-kicker">¿QUÉ TE MUEVE?</span><h2>Encuentra tu forma de explorar.</h2></div>
+                <a href="pages/explorar.html"><span aria-hidden="true">⌂</span> Cultura <b>↗</b></a>
+                <a href="pages/explorar.html"><span aria-hidden="true">≈</span> Naturaleza <b>↗</b></a>
+                <a href="pages/explorar.html"><span aria-hidden="true">✳</span> Gastronomía <b>↗</b></a>
+                <a href="pages/ofertas.html"><span aria-hidden="true">◇</span> Escapadas <b>↗</b></a>
+            </section>
+
+            <!-- sección 6-->
+            <section class="home-reviews" aria-labelledby="reviews-title">
+                <div class="reviews-heading">
+                    <span class="section-kicker">EXPERIENCIAS Y COMENTARIOS</span>
+                    <h2 id="reviews-title">Historias que inspiran a viajar<span>.</span></h2>
+                    <p>Experiencias compartidas por quienes ya comenzaron a descubrir.</p>
+                </div>
+                <div class="reviews-grid">
+                    <article class="review-card">
+                        <div class="review-person"><span class="review-avatar">OP</span><strong>Omar Pérez</strong></div>
+                        <p>“Me gusta poder descubrir destinos y tener las ideas organizadas en un mismo lugar.”</p>
+                        <div class="review-card__bottom"><span class="review-stars" aria-label="5 de 5 estrellas">★★★★★</span></div>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-person"><span class="review-avatar">CR</span><strong>Carlos Roberto</strong></div>
+                        
+                        <p>“La presentación de las opciones hace que empezar a planear sea más fácil.”</p>
+                        <div class="review-card__bottom"><span class="review-stars" aria-label="4 de 5 estrellas">★★★★</span></div>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-person"><span class="review-avatar">MT</span><strong>Manuel Torres</strong></div>
+                        <p>“Encuentro inspiración para pensar en nuevas experiencias y lugares.”</p>
+                        <div class="review-card__bottom"><span class="review-stars" aria-label="5 de 5 estrellas">★★★★★</span>
+                        
+                        
+                    </article>
+                </div>
+                <p class="reviews-notice">¡Mantente al día! Síguenos en nuestras redes sociales o suscríbete para recibir novedades.</p>
+            </section>
+
+         <!-- pie de página -->
+            <footer class="home-footer">
+    <div class="footer-brand-block">
+        <a class="home-brand" href="index.html"><span class="home-brand__symbol">V</span><span>VOYA</span></a>
+        <p>Si hay un destino, VOYA encuentra el camino.</p>
+    </div>
+    <div class="footer-column">
+        <h3>Explora</h3>
+        <a href="pages/explorar.html">Destinos</a>
+        <a href="pages/ofertas.html">Ofertas y experiencias</a>
+        <a href="pages/favoritos.html">Mis favoritos</a>
+        <a href="pages/itinerario.html">Itinerario</a>
+    </div>
+    <div class="footer-column">
+        <h3>Estamos para ayudarte</h3>
+        <a href="pages/soporte.html">Centro de soporte</a>
+        <span>contacto@voya.co</span>
+        <span>+57 318 297 0125</span>
+        <span>Horario: Lun–Vie, 8:00 AM–5:00 PM</span>
+    </div>
+    <div class="footer-bottom"><span>© 2026 VOYA · Proyecto académico</span><span>Innovación • Descubrimiento • Experiencias</span></div>
+</footer>
+        </main>
+    </div>
+    
+    <!-- script -->
+    <script src="js/ui/viajeros-ui.js"></script>
+</body>
+</html>
