@@ -1,9 +1,9 @@
-##Titulo: Voya.
+## Titulo: Voya.
 
-##servicios: 
+## servicios: 
 apis + almacemiento.
 
-##organización:
+## organización:
 Estructura organizada detalladamente por divisiónes por subcarpeta para que el desarrollador tenga la facilidad y movilidad absoluta de los archivos.
 
 ## Créditos de imágenes
