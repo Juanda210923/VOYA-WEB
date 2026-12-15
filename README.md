@@ -1,10 +1,12 @@
-## Titulo: Voya.
 
 ## servicios: 
-apis + almacemiento.
+- País
+- Storage
+- Plantilla de respaldo
+- configuración de clave 
 
 ## organización:
-Estructura organizada detalladamente por divisiónes por subcarpeta para que el desarrollador tenga la facilidad y movilidad absoluta de los archivos.
+Estructura organizada detalladamente por divisiones por subcarpeta para que el desarrollador tenga la facilidad y movilidad absoluta de los archivos.
 
 ## Créditos de imágenes
 Fotografías de [Unsplash](https://unsplash.com):
